@@ -1,0 +1,14 @@
+Order ID: 101
+Products:
+Product ID: 201
+Name: Laptop
+Price: 60000.0
+Stock: 1
+
+Product ID: 202
+Name: Sony TV
+Price: 45000.0
+Stock: 1
+
+Total Price: 105000.0
+Status: Created
